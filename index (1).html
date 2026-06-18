@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de PANCs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6;
+            color: #333;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9fbf9;
+        }
+
+        .header { 
+            text-align: center; 
+            background-color: #27ae60; 
+            color: white;
+            padding: 30px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            margin-bottom: 10px;
+            font-size: 1.8em;
+        }
+
+        .nav-menu { 
+            background: #f1f8f4; 
+            padding: 15px; 
+            border-radius: 5px; 
+            margin-bottom: 30px;
+        }
+
+        .nav-menu ul { 
+            list-style: none; 
+            padding: 0; 
+            display: flex; 
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav-menu li { 
+            font-weight: bold; 
+            color: #27ae60; 
+        }
+
+        h2 { 
+            color: #27ae60; 
+            border-bottom: 2px solid #27ae60; 
+            padding-bottom: 8px;
+            margin: 40px 0 20px;
+            font-size: 1.5em;
+        }
+
+        .panc-section { 
+            margin-bottom: 40px; 
+            page-break-inside: avoid; 
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .panc-section h3 {
+            color: #2d3436;
+            margin-bottom: 15px;
+        }
+
+        .panc-content { 
+            display: flex; 
+            flex-direction: row; 
+            gap: 20px; 
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .panc-image { 
+            width: 250px; 
+            height: 180px; 
+            object-fit: cover; 
+            border-radius: 6px;
+            max-width: 100%;
+        }
+
+        .panc-text { 
+            flex: 1; 
+            min-width: 280px;
+        }
+
+        .recipe-card { 
+            background: #fff; 
+            border: 1px solid #eee; 
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .recipe-card h3 {
+            color: #27ae60;
+            margin-bottom: 12px;
+        }
+
+        .recipe-image { 
+            width: 100%; 
+            max-height: 300px; 
+            object-fit: cover; 
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 20px; 
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        th, td { 
+            border: 1px solid #ddd; 
+            padding: 12px; 
+            text-align: left; 
+        }
+
+        th { 
+            background-color: #27ae60; 
+            color: white; 
+        }
+
+        .warning-box { 
+            background-color: #fff3cd; 
+            border-left: 6px solid #ffc107; 
+            padding: 18px; 
+            border-radius: 5px;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+
+        .footer { 
+            text-align: center; 
+            font-size: 0.8em; 
+            color: #7f8c8d; 
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        /* Ajuste para celular */
+        @media (max-width: 600px) {
+            .panc-content {
+                justify-content: center;
+            }
+            .nav-menu ul {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Guia Completo de PANCs</h1>
+        <p>Plantas Alimentícias Não Convencionais: Nutrição, Tradição e Saúde</p>
+    </div>
+
+    <div class="nav-menu">
+        <ul>
+            <li>• Para que serve cada PANC</li>
+            <li>• Receitas Práticas</li>
+            <li>• Usos Tradicionais</li>
+            <li>• Usos Medicinais</li>
+        </ul>
+    </div>
+
+    <div class="warning-box">
+        <strong>ALERTA DE SEGURANÇA:</strong> Identifique as plantas com 100% de certeza antes de consumir — existem espécies tóxicas muito parecidas. Em caso de dúvida, consulte um especialista!
+    </div>
+
+    <section>
+        <h2>Para que serve cada PANC</h2>
+
+        <div class="panc-section">
+            <h3>Ora-pro-nóbis (<em>Pereskia aculeata</em>)</h3>
+            <div class="panc-content">
+                <img src="/home/ubuntu/upload/search_images/lU9JDtsleMXq.jpg" alt="Ora-pro-nóbis" class="panc-image">
+                <div class="panc-text">
+                    <p><strong>Para que serve:</strong> Conhecida como "carne do pobre", é uma das fontes vegetais mais ricas em proteínas, além de ferro, cálcio e vitaminas A e C. Ajuda na imunidade e fortalecimento dos ossos.</p>
+                    <p><strong>Uso:</strong> Suas folhas podem ser usadas cruas em saladas, refogadas, em sopas, farofas ou massas.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panc-section">
+            <h3>Taioba (<em>Xanthosoma taioba</em>)</h3>
+            <div class="panc-content">
+                <img src="/home/ubuntu/upload/search_images/vNVmstmgaPlX.webp" alt="Taioba" class="panc-image">
+                <div class="panc-text">
+                    <p><strong>Para que serve:</strong> Fonte riquíssima de cálcio, fósforo, ferro e vitaminas do complexo B. Tem ação antioxidante e contribui para a saúde digestiva.</p>
+                    <p><strong>Uso:</strong> Deve ser consumida sempre cozida ou refogada — nunca crua, pois contém substâncias que causam irritação.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panc-section">
+            <h3>Peixinho da Horta (<em>Stachys byzantina</em>)</h3>
+            <div class="panc-content">
+                <img src="/home/ubuntu/upload/search_images/acgTaYDfR9vI.jpg" alt="Peixinho da Horta" class="panc-image">
+                <div class="panc-text">
+                    <p><strong>Para que serve:</strong> Rica em fibras, potássio e antioxidantes. Ajuda no controle da pressão arterial e melhora a digestão.</p>
+                    <p><strong>Uso:</strong> Famosa por ser empanada e frita — tem sabor que lembra peixe. Também pode ser usada em sopas e tortas.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panc-section">
+            <h3>Capuchinha (<em>Tropaeolum majus</em>)</h3>
+            <div class="panc-content">
+                <img src="/home/ubuntu/upload/search_images/w6XB0M0xxMLa.jpg" alt="Capuchinha" class="panc-image">
+                <div class="panc-text">
+                    <p><strong>Para que serve:</strong> Antibiótico natural, potente fonte de vitamina C e ferro. Age contra infecções e fortalece as defesas do organismo.</p>
+                    <p><strong>Uso:</strong> Flores e folhas decoram e temperam saladas, sanduíches, molhos e pratos quentes — tem sabor levemente picante.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panc-section">
+            <h3>Beldroega (<em>Portulaca oleracea</em>)</h3>
+            <div class="panc-content">
+                <img src="/home/ubuntu/upload/search_images/kmh7flg8hJ1O.jpg" alt="Beldroega" class="panc-image">
+                <div class="panc-text">
+                    <p><strong>Para que serve:</strong> Maior fonte vegetal de Ômega-3 existente, além de vitaminas A, C e antioxidantes. Reduz inflamações e protege o coração.</p>
+                    <p><strong>Uso:</strong> Saladas cruas ou refogados rápidos — combina muito bem com alho e tomate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Receitas Práticas</h2>
+
+        <div class="recipe-card">
+            <h3>Farofa de Ora-pro-nóbis</h3>
+            <img src="/home/ubuntu/upload/search_images/ztqacNK1IGqB.jpg" alt="Farofa de Ora-pro-nóbis" class="recipe-image">
+            <p>Refogue alho e cebola no azeite. Adicione 1 xícara de folhas picadas, deixe murchar levemente. Acrescente farinha de mandioca crua, tempere com sal e pimenta. Finalize com cheiro-verde.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3>Peixinho da Horta Frito</h3>
+            <img src="/home/ubuntu/upload/search_images/RqA0Mpu8WBJ9.jpg" alt="Peixinho da Horta Frito" class="recipe-image">
+            <p>Lave as folhas grandes e inteiras, seque bem. Passe no ovo batido com sal e depois na farinha de rosca ou farinha de trigo. Frite em óleo quente até dourar — fica crocante!</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3>Suco de Vinagreira (Hibisco)</h3>
+            <img src="/home/ubuntu/upload/search_images/QxRgQWlYNXbi.jpg" alt="Suco de Vinagreira" class="recipe-image">
+            <p>Ferva as flores secas ou frescas por 5 minutos. Coe, adoce com mel ou açúcar a gosto, adicione suco de limão e sirva gelado — refrescante e diurético!</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Tabela de Usos Medicinais</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>PANC</th>
+                    <th>Benefício Medicinal</th>
+                    <th>Uso Tradicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ora-pro-nóbis</td>
+                    <td>Antianêmica, rica em proteínas e fortalecedora</td>
+                    <td>Chá para fortalecer o organismo e recuperação</td>
+                </tr>
+                <tr>
+                    <td>Taioba</td>
+                    <td>Expectorante e calmante respiratório</td>
+                    <td>Xarope para tosse e bronquite — sempre após cozimento</td>
+                </tr>
+                <tr>
+                    <td>Beldroega</td>
+                    <td>Anti-inflamatória, cicatrizante e protetora cardíaca</td>
+                    <td>Emplasto sobre feridas, picadas e inflamações na pele</td>
+                </tr>
+                <tr>
+                    <td>Jambu</td>
+                    <td>Anestésica natural e analgésica leve</td>
+                    <td>Chá ou mastigação suave para alívio de dor de dente e garganta</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <div class="footer">
+        <p>Guia Completo de PANCs • Material educativo e informativo • Valença - Bahia • 2026</p>
+    </div>
+
+</body>
+</html>
